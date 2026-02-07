@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="8X.~Sg%-9,GrtaPEM^qa">Player</variable><variable type="KIND_SpriteKind" id=":kodqAm;71OAmHl9/+OT">Projectile</variable><variable type="KIND_SpriteKind" id="j5zi[/p80CB:]PMX},C[">Food</variable><variable type="KIND_SpriteKind" id="EQG,^|7i_H,#DiaF%)JW">Enemy</variable><variable id="/x+299x*K=]YItt[(C.L">mySprite</variable><variable id=";q6nArD^B9W5$G~oSJzb">projectile</variable></variables><block type="pxt-on-start" id="]4[7uz6.DU}o)5I]}LOh" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="p!C?EQ0yc[/JDgTz~,--"><field name="VAR" id=";q6nArD^B9W5$G~oSJzb">projectile</field><value name="VALUE"><shadow type="math_number" id="r{1k~|oZ1rr`0zQalKK?"><field name="NUM">0</field></shadow><block type="spritescreateprojectilefromside" id="RA9i+pcxO+*tAg=oG)S8"><value name="img"><shadow type="screen_image_picker" id="=6Im8+;S+SJ)B?G`pX69"><field name="img">img`
+................................
+................................
+..bbbbbbbbbbbbbbbbbbbbbbbbbbbb..
+..bffffffffffffffffffffffffffb..
+..bff333fff3fffffff3ff333ffffb..
+..bff3ff3fff3fffff3fff3ff3fffb..
+..bff3fff3ff3fffff3fff3fff3ffb..
+..bff3fff3fff3fff3ffff3fff3ffb..
+..bff3fff3fff3fff3ffff3fff3ffb..
+..bff3fff3ffff3f3fffff3fff3ffb..
+..bff3ff3fffff3f3fffff3ff3fffb..
+..bff333fffffff3ffffff333ffffb..
+..bffffffffffffffffffffffffffb..
+..bbbbbbbbbbbbbbbbbbbbbbbbbbbb..
+................................
+................................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="vx"><shadow type="spriteSpeedPicker" id="w?cD5M*bYjc7@`H*3V6k"><field name="speed">30</field></shadow></value><value name="vy"><shadow type="spriteSpeedPicker" id="fQw,)*~2XjU]|[1!:Q|u"><field name="speed">30</field></shadow></value></block></value><next><block type="spritesetsetbounceonwall" id="nQ:~7)$nrN.cmmxpZO~p"><value name="sprite"><block type="variables_get" id="l4%]J75#$g%((;=-d;T+"><field name="VAR" id=";q6nArD^B9W5$G~oSJzb">projectile</field></block></value><value name="on"><shadow type="toggleOnOff" id="iMt~lr|smr*[j[:T_u[X"><field name="on">true</field></shadow></value></block></next></block></statement></block></xml>
